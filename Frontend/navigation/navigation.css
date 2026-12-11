@@ -1,0 +1,47 @@
+.navBar {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: 50px auto auto;
+  background-color: Gray;
+  align-items: center;
+  height: 50px;
+}
+
+.logo {
+  height: 50px;
+  width: 50px;
+}
+
+.Title {
+  padding-left: 50px;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: auto auto auto repeat(4, auto);
+  gap: 10px;
+  justify-content: right;
+
+
+}
+.btn {  
+  grid-template-rows: 2px auto 10px;
+  padding: 2px;
+  text-align: center;
+  cursor: pointer;
+
+  color: black;
+  background-color: beige;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto auto auto;
+
+  gap: 10px;
+  border: 1px solid black;
+  /* background-image: url("/images/logo.png");
+    background-repeat:repeat; */
+}
