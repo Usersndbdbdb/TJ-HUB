@@ -22,7 +22,6 @@
   gap: 10px;
   justify-content: right;
 
-
 }
 .btn {  
   grid-template-rows: 2px auto 10px;
@@ -38,15 +37,41 @@
 
 body {
   display: grid;
-  grid-template-rows: auto auto auto;
-
   gap: 10px;
   border: 1px solid black;
-  /* background-image: url("/images/logo.png");
-    background-repeat:repeat; */
+  height: auto;
+}
+.home{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+    justify-content: center;
+
+    /* STYLES */
+    
+}
+ .Cards{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    text-align: left;
+    justify-content: left;
+    border: 2px solid black;
+    
+    margin: 10px;
+    padding: 10px;
+    height: auto;
+    width: auto;
+}
+
+.notifications{
+   text-align: center;
+    background-color:burlywood
 }
 
 .footer {
   background-color: Gray;
   text-align: center;
+  height: 50px;
 }
