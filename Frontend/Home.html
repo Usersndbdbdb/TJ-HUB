@@ -18,46 +18,93 @@
 
         <!-- //NAVIGATION BAR -->
         <div class="navBar">
+          <div class="category General">
+            General
+            <a class="btn" href="Home.html">
+              <img
+                src="/images/dashBoardIcons/dashboard.png"
+                alt=""
+                height="30px"
+              />Dashboard</a
+            >
           
-            <div class="category General">
-              General
-              <a class="btn" href="Home.html"> <img src="/images/dashBoardIcons/dashboard.png" alt="" height="30px">Dashboard</a>
-            </div>
+          </div>
 
-            <div class="category Learning">
-              Learning
-              <a class="btn" href="/Frontend/navigation/tasks.html"
-                > <img src="/images/dashBoardIcons/schedule.png" alt="" height="30px"> Scheduled</a
-              >
-              <a class="btn" href="/Frontend/navigation/tasks.html">
-               <img src="/images/dashBoardIcons/task.png" alt="" height="30px">Tasks
-              </a>
-              <a class="btn" href="/Frontend/navigation/workSpace.html"
-                ><img src="/images/dashBoardIcons/workspace.png" alt="" height="30px">WorkSpace</a
-              >
-              <a class="btn" href="/Frontend/navigation/studyPlanner.html"
-                ><img src="/images/dashBoardIcons/study.png" alt="" height="30px">Study Planner</a
-              >
-              <a class="btn" href="/Frontend/navigation/notes.html"><img src="/images/dashBoardIcons/notes.png" alt="" height="30px">Notes</a>
-            </div>
+          <div class="category Learning">
+            Learning
+            <a class="btn" href="/Frontend/navigation/tasks.html">
+              <img
+                src="/images/dashBoardIcons/schedule.png"
+                alt=""
+                height="30px"
+              />
+              Scheduled</a
+            >
+            <a class="btn" href="/Frontend/navigation/tasks.html">
+              <img
+                src="/images/dashBoardIcons/task.png"
+                alt=""
+                height="30px"
+              />Tasks
+            </a>
+            <a class="btn" href="/Frontend/navigation/workSpace.html"
+              ><img
+                src="/images/dashBoardIcons/workspace.png"
+                alt=""
+                height="30px"
+              />WorkSpace</a
+            >
+            <a class="btn" href="/Frontend/navigation/studyPlanner.html"
+              ><img
+                src="/images/dashBoardIcons/study.png"
+                alt=""
+                height="30px"
+              />Study Planner</a
+            >
+            <a class="btn" href="/Frontend/navigation/notes.html"
+              ><img
+                src="/images/dashBoardIcons/notes.png"
+                alt=""
+                height="30px"
+              />Notes</a
+            >
+          </div>
 
-            <div class="category Perfomance">
-              Perfomance
-              <a class="btn" href="/Frontend/navigation/tasks.html">
-                <img src="/images/dashBoardIcons/progress.png" alt="" height="30px">Progress</a>
-              <a href="" class="btn">
-                <img src="/images/dashBoardIcons/issue.png" alt="" height="30px">Issue</a>
-            </div>
+          <div class="category Perfomance">
+            Perfomance
+            <a class="btn" href="/Frontend/navigation/tasks.html">
+              <img
+                src="/images/dashBoardIcons/progress.png"
+                alt=""
+                height="30px"
+              />Progress</a
+            >
+            <a href="" class="btn">
+              <img
+                src="/images/dashBoardIcons/issue.png"
+                alt=""
+                height="30px"
+              />Issue</a
+            >
+          </div>
 
-            <div class="category Support">
-              Support
-              <a class="btn" href="/Frontend/navigation/profile.html"
-                ><img src="/images/dashBoardIcons/profile.png" alt="" height="30px">Profile</a
-              >
-              <a class="btn" href="/Frontend/navigation/tasks.html">
-                <img src="/images/dashBoardIcons/logout.png" alt="" height="30px">Logout</a>
-            </div>
-
+          <div class="category Support">
+            Support
+            <a class="btn" href="/Frontend/navigation/profile.html"
+              ><img
+                src="/images/dashBoardIcons/profile.png"
+                alt=""
+                height="30px"
+              />Profile</a
+            >
+            <a class="btn" href="/Frontend/navigation/tasks.html">
+              <img
+                src="/images/dashBoardIcons/logout.png"
+                alt=""
+                height="30px"
+              />Logout</a
+            >
+          </div>
         </div>
       </div>
 
@@ -69,6 +116,7 @@
               alt="userDP"
               height="60px"
               width="40px"
+              class="userDP"
             />
             <h2>Name</h2>
             <p></p>
@@ -99,9 +147,9 @@
             </div>
           </div>
           <div class="taskCategoryContainer">
-            <p class="taskCategory">To Do</p>
-            <p class="taskCategory">In Progress</p>
-            <p class="taskCategory">Completed</p>
+            <p class="taskCategory" id="toDo">To Do</p>
+            <p class="taskCategory" id="inProgress">In Progress</p>
+            <p class="taskCategory" id="completed">Completed</p>
           </div>
           <div class="taskList">
             <div class="taskPage">Task1</div>
@@ -123,13 +171,55 @@
               <img src="/images/add.png" alt="add icon" height="20px" />
             </div>
           </div>
-          <div class="noteView"></div>
+          <div class="noteViewContainer">
+            <div class="noteView">
+              <h3>Note 1</h3>
+              <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus accusamus nulla omnis expedita quas nobis velit eius mollitia, excepturi eos voluptas praesentium, harum, explicabo culpa? Necessitatibus aliquam architecto ea quibusdam!</p>
+              <footer>Date:</footer>
+            </div>
+            <div class="noteView">
+              <h3>Note 2</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat dicta omnis quos aperiam id vero ab aliquid, inventore sequi? Voluptatum dolorem sapiente reprehenderit? Nisi at, voluptatibus est animi dignissimos dolor!</p>
+              <footer>Date:</footer>
+            </div>
+          </div>
+          <button class="showAllNote" id="AllNotes">Show All >></button>
         </div>
+
+
         <div class="scheduleCard">
-          <h2>My Schedule</h2>
+          <div class="scheduleHeader">
+            <h2>My Schedule</h2>
+            <img src="/images/add.png" alt="" class="taskIconRight">
+            <div class="dateSelector">
+              Date
+              <select name="" id="">
+                <option value="0">11/12/26</option>
+                <option value="1">12/12/26</option>
+                <option value="2">13/12/26</option>
+              </select>
+            </div>
+          </div>
         </div>
+
+
         <div class="progressCard">
-          <h2>My Progress</h2>
+          <div class="scheduleHeader">
+            <h2>My Progress</h2>
+            <img src="/images/add.png" alt="" class="taskIconRight">
+            <div class="dateSelector">
+              Date
+              <select name="" id="">
+                <option value="0">11/12/26</option>
+                <option value="1">12/12/26</option>
+                <option value="2">13/12/26</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="progressContent">
+            
+          </div>
         </div>
         <div class="posts"></div>
       </div>
@@ -138,5 +228,7 @@
     <div class="footer">
       <p>&copy; 2023 TJ HUB. All rights reserved.</p>
     </div>
+
+    <script src="/Frontend/index.js"></script>
   </body>
 </html>
