@@ -1,73 +1,199 @@
+body {
+  display: grid;
+  gap: 10px;
+  border: 1px solid black;
+  height: 100vh;
+}
+.Cards {
+  border: 2px solid black;
+  padding: 10px;
+  height: 100vh;
+  width: auto;
+}
+.home {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr;
+  justify-content: center;
+  height: 100vh;
+}
+
+
+/* LEFT CARD SETTING */
 .navBar {
   display: grid;
-  grid-template-columns: auto auto auto;
-  grid-template-rows: 50px auto auto;
-  background-color: Gray;
-  align-items: center;
-  height: 50px;
+  grid-template-rows: .3fr .9fr .5fr .5fr  ;
+  align-items: left; 
 }
+
 
 .logo {
   height: 50px;
   width: 50px;
 }
 
-.Title {
-  padding-left: 50px;
-}
 
-.links {
-  display: grid;
-  grid-template-columns: auto auto auto repeat(4, auto);
-  gap: 10px;
-  justify-content: right;
-
-}
-.btn {  
-  grid-template-rows: 2px auto 10px;
+.btn {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
   padding: 2px;
   text-align: center;
-  cursor: pointer;
-
   color: black;
-  background-color: beige;
-  border: 2px solid black;
-  border-radius: 10px;
+  width: 100%;
+  text-align: center;
+
+  
 }
 
-body {
+.btn:hover{
+  background-color: darkgray;
+  color: white;
+}
+
+.category{
   display: grid;
-  gap: 10px;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+
+  align-items: left;
+  justify-content: left;
+  padding-left: 0px;
+  width: 190px;
+
+  color: gray;
+}
+
+
+
+.Left{
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 5fr;
+}
+.userCard {
+  display: grid;
+  grid-template-columns: 1fr 1fr ;
+}
+
+
+
+
+/* MIDDLE CARD SETINGS  */
+.Middle{
+  display:grid;
+  grid-template-rows: 1fr 5fr 5fr;
+  gap: 40px;
+  /* justify-content: center; */
+}
+.notificationCard{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  height: 70px;
+  grid-template-rows: 1fr;
+}
+.Search{
+  border:0px;
+  background-color: aquamarine;
+  max-height: 40px;
+}
+.notification{
+  border:0px;
+  background-color: yellowgreen;
+  max-height: 40px;
+}
+.aboutUser{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  grid: template rows 1fr 1fr ;
+  gap: 0px;
+  
+}
+.taskCard{
+  display: grid;
+  grid-template-columns: 1fr  ;
+  grid-template-rows: .1fr 1fr 1fr 2fr .2fr;
+  border:3px solid black;
+  align-items: top;
+  padding: 5px;
+  /* padding-top: 10px; */
+}
+.taskHeader{
+  display:grid;
+  grid-template-columns: 6fr 1fr ;
+  
+}
+.taskIconMiddle{
+  /* justify-content: center; */
+  padding: 5px;
+  margin-top: 15px;
+  border: 2px solid lightgray;
+  border-radius: 10px;
+  height: 20px;
+  width: 20px;
+  background-color: beige;
+}
+.taskCategoryContainer{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr ;
+  gap: 5px;
+  
+  
+}
+.taskCategory{
+  text-align: center;
   border: 1px solid black;
-  height: auto;
+  border-radius: 10px;
+  max-height: 20px;
+  min-width: 70px;
+  
+  cursor:pointer
 }
-.home{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(2, 1fr);
-    gap: 10px;
-    justify-content: center;
-
-    /* STYLES */
-    
-}
- .Cards{
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-    text-align: left;
-    justify-content: left;
-    border: 2px solid black;
-    
-    margin: 10px;
-    padding: 10px;
-    height: auto;
-    width: auto;
+.taskCategory:hover{
+  background-color: black;
+  color:white;
 }
 
-.notifications{
-   text-align: center;
-    background-color:burlywood
+
+/* RIGHT CARD SETTINGS */
+.Right{
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+}
+
+.noteCard{
+  display:grid;
+  grid-template-columns: 1fr ;
+  grid-template-rows: 1fr 3fr;
+  align-items: top;
+  padding-left: 10px;
+  padding-top: 2px;
+  
+  border:2px solid green;
+}
+.noteHeader{
+  display:grid;
+  grid-template-columns: 5fr 1fr;
+}
+
+.taskIconRight{
+  align-items: center;
+  margin:10px;
+  padding: 10px;
+  padding-right: 15px;
+  border: 1px solid lightgray;
+  border-radius: 50px;
+  max-height: 15px;
+  max-width: 15px;
+  
+  cursor: pointer;
+}
+
+.scheduleCard{
+  border: 2px solid blue;
+}
+
+.progressCard{
+  border:2px solid magenta;
 }
 
 .footer {

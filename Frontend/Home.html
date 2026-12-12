@@ -8,53 +8,135 @@
   </head>
 
   <body>
-    <!-- //NAVIGATION BAR -->
-    <div class="navBar">
-      <img src="/images/logo.png" alt="Logo is loading" class="logo" />
-      <h1 class="Title">TJ HUB</h1>
-      <div class="links">
-        <a class="btn" href="Home.html">Dashboard</a>
-        <a class="btn" href="/Frontend/navigation/tasks.html">Tasks</a>
-        <a class="btn" href="/Frontend/navigation/workSpace.html">WorkSpace</a>
-        <a class="btn" href="/Frontend/navigation/studyPlanner.html"
-          >Study Planner</a
-        >
-        <a class="btn" href="/Frontend/navigation/notes.html">Notes</a>
-        <a class="btn" href="/Frontend/navigation/profile.html">Profile</a>
-      </div>
-    </div>
-
-
     <!-- HOME -->
     <div class="home">
+      <div class="Left Cards">
+        <div class="userCard">
+          <img src="/images/logo.png" alt="Logo is loading" class="logo" />
+          <h3>Tirthabasi</h3>
+        </div>
 
-      <div  class=" overview Cards">
-        <H2>OVERVIEW</H2>
-        This is Status Overview
+        <!-- //NAVIGATION BAR -->
+        <div class="navBar">
+          
+            <div class="category General">
+              General
+              <a class="btn" href="Home.html"> <img src="/images/dashBoardIcons/dashboard.png" alt="" height="30px">Dashboard</a>
+            </div>
+
+            <div class="category Learning">
+              Learning
+              <a class="btn" href="/Frontend/navigation/tasks.html"
+                > <img src="/images/dashBoardIcons/schedule.png" alt="" height="30px"> Scheduled</a
+              >
+              <a class="btn" href="/Frontend/navigation/tasks.html">
+               <img src="/images/dashBoardIcons/task.png" alt="" height="30px">Tasks
+              </a>
+              <a class="btn" href="/Frontend/navigation/workSpace.html"
+                ><img src="/images/dashBoardIcons/workspace.png" alt="" height="30px">WorkSpace</a
+              >
+              <a class="btn" href="/Frontend/navigation/studyPlanner.html"
+                ><img src="/images/dashBoardIcons/study.png" alt="" height="30px">Study Planner</a
+              >
+              <a class="btn" href="/Frontend/navigation/notes.html"><img src="/images/dashBoardIcons/notes.png" alt="" height="30px">Notes</a>
+            </div>
+
+            <div class="category Perfomance">
+              Perfomance
+              <a class="btn" href="/Frontend/navigation/tasks.html">
+                <img src="/images/dashBoardIcons/progress.png" alt="" height="30px">Progress</a>
+              <a href="" class="btn">
+                <img src="/images/dashBoardIcons/issue.png" alt="" height="30px">Issue</a>
+            </div>
+
+            <div class="category Support">
+              Support
+              <a class="btn" href="/Frontend/navigation/profile.html"
+                ><img src="/images/dashBoardIcons/profile.png" alt="" height="30px">Profile</a
+              >
+              <a class="btn" href="/Frontend/navigation/tasks.html">
+                <img src="/images/dashBoardIcons/logout.png" alt="" height="30px">Logout</a>
+            </div>
+
+        </div>
       </div>
 
-      <div class="TJOS Cards" >
-        <H2>TJOS</H2>
-        <p>All TJ OS Updates Apper Here</p>
+      <div class="Middle Cards">
+        <div class="notificationCard">
+          <div class="aboutUser">
+            <img
+              src="/images/logo.png"
+              alt="userDP"
+              height="60px"
+              width="40px"
+            />
+            <h2>Name</h2>
+            <p></p>
+            <p>Designation/Status</p>
+          </div>
+          <button class="notification">
+            <img
+              src="/images/notification.png"
+              alt="Notification Icon"
+              height="20px"
+              width="15px"
+            />
+          </button>
+          <button class="Search">
+            <img
+              src="/images/search.png"
+              alt="Search Icon"
+              height="20px"
+              width="15px"
+            />
+          </button>
+        </div>
+        <div class="taskCard">
+          <div class="taskHeader">
+            <h1>My Tasks</h1>
+            <div class="taskIconMiddle">
+              <img src="/images/add.png" alt="taskIcon" height="20px" />
+            </div>
+          </div>
+          <div class="taskCategoryContainer">
+            <p class="taskCategory">To Do</p>
+            <p class="taskCategory">In Progress</p>
+            <p class="taskCategory">Completed</p>
+          </div>
+          <div class="taskList">
+            <div class="taskPage">Task1</div>
+            <div class="taskPage">Task2</div>
+            <div class="taskPage">Task3</div>
+            <div class="taskPage">Task4</div>
+          </div>
+
+          <div class="blankGrid"></div>
+          <button class="showAllTask">Show All Tasks</button>
+        </div>
       </div>
 
-      <div class="media Cards" >
-        <h1>MEDIA</h1>
-        <p>ALL Posts Apper here . Lorem ipsum dolor sit ere, maxime!</p>
+      <div class="Right Cards">
+        <div class="noteCard">
+          <div class="noteHeader">
+            <h2>My Notes</h2>
+            <div class="taskIconRight">
+              <img src="/images/add.png" alt="add icon" height="20px" />
+            </div>
+          </div>
+          <div class="noteView"></div>
+        </div>
+        <div class="scheduleCard">
+          <h2>My Schedule</h2>
+        </div>
+        <div class="progressCard">
+          <h2>My Progress</h2>
+        </div>
         <div class="posts"></div>
       </div>
-
-      <div class="notifications Cards" >
-        <H2><u>NOTIFICATIONS</u></H2>
-        <p>Notifications Appear Here</p>
-      </div>
-
-      
     </div>
-    
+
     <div class="footer">
       <p>&copy; 2023 TJ HUB. All rights reserved.</p>
     </div>
-
   </body>
 </html>
